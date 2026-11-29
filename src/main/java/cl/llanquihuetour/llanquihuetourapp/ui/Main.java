@@ -34,6 +34,7 @@ public class Main {
             System.out.println("2- Para buscar un tour por ciudad o país de destino, ingresa un término de búsqueda.");
             System.out.println("3- Para ver todos los tours, ingresa \"todos\".");
             System.out.println("4- Para salir del programa, escribe \"salir\".\n");
+            System.out.print(">> ");
             entrada = sc.nextLine();
             if (entrada == null || entrada.isBlank()) {
                 continue;
@@ -65,6 +66,8 @@ public class Main {
                 continue;
             }
 
+            // todo falta actualizar el readmeeeee.
+
             // Búsqueda de tours por palabras clave.
             encontrados = 0;
             for (Tour tour : tours) {
@@ -78,22 +81,7 @@ public class Main {
                 System.out.println("No se encontró ningún tour con ese término de búsqueda.\n");
             }
         }
-
-
-
-
-        //
-
-
-
-
-
-
-
-
-
-
-
+        
         // Cerrar scanner
         sc.close();
     }

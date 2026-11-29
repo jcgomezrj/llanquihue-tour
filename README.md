@@ -1,5 +1,5 @@
 ![Duoc UC](https://www.duoc.cl/wp-content/uploads/2022/09/logo-0.png)
-# 🧠 Actividad Sumativa 2 – Desarrollo Orientado a Objetos I
+# 🧠 Actividad Formativa 4 – Desarrollo Orientado a Objetos I
 
 ## 👤 Autor del proyecto
 - **Nombre completo:** Juan Carlos Gómez Rojas
@@ -10,13 +10,13 @@
 ---
 
 ## 📘 Descripción general del sistema
-Este proyecto LlanquihueTourApp corresponde a la Actividad Sumativa 2 de la asignatura 
-*Desarrollo Orientado a Objetos I*.
-Se trata de un sistema orientado a objetos desarrollado en Java, 
-cuyo objetivo es obtener una lista de objetos a partir de un archivo de texto, 
-incluyendo validaciones y excepciones para luego mostrarlos en pantalla, además de
-tener un sistema de búsqueda de texto por terminal.
-Todo esto en el contexto de una empresa ficticia de turismo.
+LlanquihueTourApp corresponde a la Actividad Formativa 4 de la asignatura *Desarrollo Orientado a Objetos I*.
+Se trata de un sistema orientado a objetos desarrollado en Java, cuyo objetivo es crear una súperclase
+con tres subclases que heredan de ella, instanciarlas y mostrarlas usando métodos toString() sobrescritos.
+Además de los requerimientos de esta actividad, el programa mantiene sus capacidades anteriores de leer
+una lista de tours desde un archivo y mostrar todos o algunos de ellos mediante búsquedas de consola. Se agregó 
+un menú principal de línea de comandos que permite acceder a todas las funciones. Se incluye uso de validaciones 
+y excepciones.
 
 ---
 
@@ -49,8 +49,8 @@ git clone https://github.com/jcgomezrj/llanquihue-tour.git
 
 **Repositorio GitHub:** <https://github.com/jcgomezrj/llanquihue-tour>
 
-**Fecha de entrega:** 23/11/2026
+**Fecha de entrega:** 29/11/2026
 
 ---
 
-© Duoc UC | Escuela de Informática y Telecomunicaciones | Actividad Formativa 3
+© Duoc UC | Escuela de Informática y Telecomunicaciones | Actividad Formativa 4
