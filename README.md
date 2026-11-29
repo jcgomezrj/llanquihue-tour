@@ -11,8 +11,9 @@
 
 ## 📘 Descripción general del sistema
 LlanquihueTourApp corresponde a la Actividad Formativa 4 de la asignatura *Desarrollo Orientado a Objetos I*.
-Se trata de un sistema orientado a objetos desarrollado en Java, cuyo objetivo es crear una súperclase
-con tres subclases que heredan de ella, instanciarlas y mostrarlas usando métodos toString() sobrescritos.
+Se trata de un sistema orientado a objetos desarrollado en Java, cuyo objetivo es crear una súperclase 
+ServicioTuristico con tres subclases que heredan de ella, llamadas RutaGastronomica, PaseoLacustre y 
+ExcursionCultural, instanciarlas y mostrarlas usando métodos toString() sobrescritos.
 Además de los requerimientos de esta actividad, el programa mantiene sus capacidades anteriores de leer
 una lista de tours desde un archivo y mostrar todos o algunos de ellos mediante búsquedas de consola. Se agregó 
 un menú principal de línea de comandos que permite acceder a todas las funciones. Se incluye uso de validaciones 
