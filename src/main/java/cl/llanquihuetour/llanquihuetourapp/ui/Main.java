@@ -66,8 +66,6 @@ public class Main {
                 continue;
             }
 
-            // todo falta actualizar el readmeeeee.
-
             // Búsqueda de tours por palabras clave.
             encontrados = 0;
             for (Tour tour : tours) {
