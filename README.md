@@ -11,7 +11,7 @@
 
 ## 📘 Descripción general del sistema
 LlanquihueTourApp corresponde a la Actividad Formativa 4 de la asignatura *Desarrollo Orientado a Objetos I*.
-Se trata de un sistema orientado a objetos desarrollado en Java, cuyo objetivo es crear una súperclase 
+Se trata de un sistema orientado a objetos desarrollado en Java, cuyo objetivo es crear una superclase 
 ServicioTuristico con tres subclases que heredan de ella, llamadas RutaGastronomica, PaseoLacustre y 
 ExcursionCultural, instanciarlas y mostrarlas usando métodos toString() sobrescritos.
 Además de los requerimientos de esta actividad, el programa mantiene sus capacidades anteriores de leer
@@ -26,7 +26,7 @@ y excepciones.
 ```plaintext
 📁 src/
 ├── ui/         # Clase principal con el método main
-├── model/      # Clases de dominio (Tour y EstructuraCostos)
+├── model/      # Clases de dominio (ServicioTuristico, RutaGastronomica, PaseoLacustre, ExcursionCulturalTour y EstructuraCostos).
 ├── data/       # Gestión de datos (GestorDatos)
 ├── resources/  # Archivo txt con datos (tours.txt)
 ````
@@ -50,7 +50,7 @@ git clone https://github.com/jcgomezrj/llanquihue-tour.git
 
 **Repositorio GitHub:** <https://github.com/jcgomezrj/llanquihue-tour>
 
-**Fecha de entrega:** 29/11/2026
+**Fecha de entrega:** 30/11/2026
 
 ---
 
