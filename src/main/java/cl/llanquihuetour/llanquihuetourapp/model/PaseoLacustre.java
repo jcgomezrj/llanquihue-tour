@@ -22,7 +22,7 @@ public class PaseoLacustre extends ServicioTuristico {
         String[] embarcaciones = {"lancha", "velero", "catamarán", "catamaran", "bote"};
         boolean esValido = false;
         for (String embarcacion : embarcaciones) {
-            if (embarcacion.trim().equals(tipoEmbarcacion)) {
+            if (embarcacion.equals(tipoEmbarcacion.trim())) {
                 esValido = true;
             }
         }

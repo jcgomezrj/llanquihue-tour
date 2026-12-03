@@ -1,6 +1,7 @@
 package cl.llanquihuetour.llanquihuetourapp.ui;
 
 import cl.llanquihuetour.llanquihuetourapp.data.GestorDatos;
+import cl.llanquihuetour.llanquihuetourapp.data.GestorServicios;
 import cl.llanquihuetour.llanquihuetourapp.model.*;
 
 import java.io.IOException;
@@ -13,7 +14,8 @@ public class Main {
     public static void main(String[] args) {
 
         // Declaraciones globales.
-        GestorDatos gestor = new GestorDatos();
+        GestorDatos gestorDatos = new GestorDatos();
+        GestorServicios gestorServicios = new GestorServicios();
         Scanner sc = new Scanner(System.in);
         String entrada = "";
         int encontrados = 0;
@@ -22,7 +24,7 @@ public class Main {
         // Cargar lista desde el gestor de datos.
         final Path rutaArchivo = Path.of("src/main/resources/tours.txt");
         try {
-            tours = gestor.cargarTours(rutaArchivo);
+            tours = gestorDatos.cargarTours(rutaArchivo);
         } catch (IOException e) {
             System.err.println("Error al intentar abrir el archivo " + rutaArchivo.toAbsolutePath());
         }
@@ -45,7 +47,7 @@ public class Main {
 
             // Mostrar Servicios Turísticos.
             if (entrada.equals("servicios")) {
-                gestor.demostracionObjetos();
+                gestorServicios.demostracionObjetos();
                 continue;
             }
 
