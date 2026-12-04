@@ -1,9 +1,6 @@
 package cl.llanquihuetour.llanquihuetourapp.data;
 
-import cl.llanquihuetour.llanquihuetourapp.model.ExcursionCultural;
-import cl.llanquihuetour.llanquihuetourapp.model.PaseoLacustre;
-import cl.llanquihuetour.llanquihuetourapp.model.RutaGastronomica;
-import cl.llanquihuetour.llanquihuetourapp.model.ServicioTuristico;
+import cl.llanquihuetour.llanquihuetourapp.model.*;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -28,9 +25,9 @@ public class GestorServicios {
 
         // Agregar objetos a la lista.
         listaServicios.add(new PaseoLacustre(
-                        "Lago Tinguiririca", 3, "velero"));
+                        "Lago Tinguiririca", 3, TipoEmbarcacion.VELERO));
         listaServicios.add(new PaseoLacustre(
-                "Lago Ranco", 4, "lancha"));
+                "Lago Ranco", 4, TipoEmbarcacion.LANCHA));
         listaServicios.add(new ExcursionCultural(
                 "Puerto de Talcahuano", 2, "Monitor Huáscar"));
         listaServicios.add(new ExcursionCultural(
@@ -75,11 +72,11 @@ public class GestorServicios {
         PaseoLacustre paseoLacustre1 = new PaseoLacustre(
                 "Lago Ranco",
                 5,
-                "velero");
+                TipoEmbarcacion.VELERO);
         PaseoLacustre paseoLacustre2 = new PaseoLacustre(
                 "Lago de Todos Los Santos",
                 4,
-                "catamarán");
+                TipoEmbarcacion.LANCHA);
         ExcursionCultural excursionCultural1 = new ExcursionCultural(
                 "Centro Histórico de Santiago",
                 5,
