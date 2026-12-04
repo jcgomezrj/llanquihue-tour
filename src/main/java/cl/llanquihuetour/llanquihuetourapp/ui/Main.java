@@ -53,13 +53,21 @@ public class Main {
 
             // Mostrar paseos lacustres, excursiones culturales y rutas gastronómicas.
             if (entrada.equals("nuevo")) {
-                gestorServicios.mostrarSubClases();
+                try {
+                    gestorServicios.mostrarSubClases();
+                } catch (IllegalArgumentException e) {
+                    System.err.println("Error al instanciar clases: " + e.getMessage());
+                }
                 continue;
             }
 
             // Mostrar Servicios Turísticos antiguos.
             if (entrada.equals("servicios")) {
-                gestorServicios.demostracionObjetos();
+                try {
+                    gestorServicios.demostracionObjetos();
+                } catch (IllegalArgumentException e) {
+                    System.err.println("Error al instanciar clases: " + e.getMessage());
+                }
                 continue;
             }
 
