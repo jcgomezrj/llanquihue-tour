@@ -38,4 +38,12 @@ public class PaseoLacustre extends ServicioTuristico {
                 "Duración en horas: " + super.getDuracionHoras() + "\n" +
                 "Tipo de Embarcación: " + tipoEmbarcacion + "\n";
     }
+
+    @Override
+    public void mostrarInformacion() {
+        String info = "⚓️El Paseo Lacustre \"" + this.getNombre() +
+                "\" tiene una duración de " + this.getDuracionHoras() +
+                " horas y se realiza en una embarcación tipo \"" + getTipoEmbarcacion() + "\".";
+        System.out.println(info);
+    }
 }

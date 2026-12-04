@@ -31,4 +31,12 @@ public class ExcursionCultural extends ServicioTuristico {
                 "Duración en horas: " + super.getDuracionHoras() + "\n" +
                 "Lugar Histórico: " + lugarHistorico + "\n";
     }
+
+    @Override
+    public void mostrarInformacion() {
+        String info = "🏛️La Excursión Cultural \"" + this.getNombre() +
+                "\" tiene una duración de " + this.getDuracionHoras() +
+                " horas y se realiza en el lugar histórico \"" + getLugarHistorico() + "\".";
+        System.out.println(info);
+    }
 }

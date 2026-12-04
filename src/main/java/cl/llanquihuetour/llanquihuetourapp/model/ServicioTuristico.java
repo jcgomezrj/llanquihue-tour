@@ -51,4 +51,11 @@ public class ServicioTuristico {
                 "Nombre: " + nombre + "\n" +
                 "Duración en horas: " + duracionHoras + "\n";
     }
+
+    public void mostrarInformacion() {
+        String info = "➡️El Servicio Turístico \"" + this.getNombre() +
+                "\" tiene una duración de " + this.getDuracionHoras() +
+                " horas.";
+        System.out.println(info);
+    }
 }

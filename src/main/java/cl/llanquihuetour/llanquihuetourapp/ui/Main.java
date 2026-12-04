@@ -29,6 +29,27 @@ public class Main {
             System.err.println("Error al intentar abrir el archivo " + rutaArchivo.toAbsolutePath());
         }
 
+        // Pruebas temporales ************************************
+        ServicioTuristico servicio = new ServicioTuristico(
+                "Nombre",
+                5);
+        servicio.mostrarInformacion();
+        ServicioTuristico ruta = new RutaGastronomica(
+                "Nombre de la Ruta",
+                4,
+                7);
+        ruta.mostrarInformacion();
+        ServicioTuristico paseo = new PaseoLacustre(
+                "Nombre Lacustre",
+                3,
+                "catamarán");
+        paseo.mostrarInformacion();
+        ServicioTuristico excursion = new ExcursionCultural(
+                "Nombre de la excursión",
+                4,
+                "Catedral de Santiago");
+        excursion.mostrarInformacion();
+
         // Interacción con el usuario.
         System.out.println("\n***** Bienvenidos/as a Llanquihue Tour App. ¿Qué deseas hacer hoy? *****\n");
         while (true) {

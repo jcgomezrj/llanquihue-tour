@@ -31,4 +31,12 @@ public class RutaGastronomica extends ServicioTuristico {
                 "Duración en horas: " + super.getDuracionHoras() + "\n" +
                 "Numero de paradas: " + numeroDeParadas + "\n";
     }
+
+    @Override
+    public void mostrarInformacion() {
+        String info = "🥘La Ruta Gastronómica \"" + this.getNombre() +
+                "\" tiene una duración de " + this.getDuracionHoras() +
+                " horas y contempla " + getNumeroDeParadas() + " paradas.";
+        System.out.println(info);
+    }
 }
