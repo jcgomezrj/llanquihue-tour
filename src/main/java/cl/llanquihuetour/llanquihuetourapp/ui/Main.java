@@ -29,34 +29,19 @@ public class Main {
             System.err.println("Error al intentar abrir el archivo " + rutaArchivo.toAbsolutePath());
         }
 
-        // Pruebas temporales ************************************
-        ServicioTuristico servicio = new ServicioTuristico(
-                "Nombre",
-                5);
-        servicio.mostrarInformacion();
-        ServicioTuristico ruta = new RutaGastronomica(
-                "Nombre de la Ruta",
-                4,
-                7);
-        ruta.mostrarInformacion();
-        ServicioTuristico paseo = new PaseoLacustre(
-                "Nombre Lacustre",
-                3,
-                "catamarán");
-        paseo.mostrarInformacion();
-        ServicioTuristico excursion = new ExcursionCultural(
-                "Nombre de la excursión",
-                4,
-                "Catedral de Santiago");
-        excursion.mostrarInformacion();
-
         // Interacción con el usuario.
         System.out.println("\n***** Bienvenidos/as a Llanquihue Tour App. ¿Qué deseas hacer hoy? *****\n");
         while (true) {
-            System.out.println("1- Para ver nuestras nuevas opciones de Servicios Turísticos, escribe \"servicios\".");
-            System.out.println("2- Para buscar un tour por ciudad o país de destino, ingresa un término de búsqueda.");
-            System.out.println("3- Para ver todos los tours, ingresa \"todos\".");
-            System.out.println("4- Para salir del programa, escribe \"salir\".\n");
+            System.out.println(
+                    "1- Lo último: Paseos Lacustres, Excursiones Culturales y Rutas Gastronómicas; escribe \"nuevo\".");
+            System.out.println(
+                    "2- Para ver opciones anteriores de Servicios Turísticos, escribe \"servicios\".");
+            System.out.println(
+                    "3- Para buscar un tour por ciudad o país de destino, ingresa un término de búsqueda.");
+            System.out.println(
+                    "4- Para ver todos los tours, ingresa \"todos\".");
+            System.out.println(
+                    "5- Para salir del programa, escribe \"salir\".\n");
             System.out.print(">> ");
             entrada = sc.nextLine();
             if (entrada == null || entrada.isBlank()) {
@@ -66,7 +51,13 @@ public class Main {
             // Estandarizar la entrada para comparaciones.
             entrada = entrada.trim().toLowerCase();
 
-            // Mostrar Servicios Turísticos.
+            // Mostrar paseos lacustres, excursiones culturales y rutas gastronómicas.
+            if (entrada.equals("nuevo")) {
+                gestorServicios.mostrarSubClases();
+                continue;
+            }
+
+            // Mostrar Servicios Turísticos antiguos.
             if (entrada.equals("servicios")) {
                 gestorServicios.demostracionObjetos();
                 continue;

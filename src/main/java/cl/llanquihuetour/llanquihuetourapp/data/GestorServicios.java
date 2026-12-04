@@ -3,11 +3,63 @@ package cl.llanquihuetour.llanquihuetourapp.data;
 import cl.llanquihuetour.llanquihuetourapp.model.ExcursionCultural;
 import cl.llanquihuetour.llanquihuetourapp.model.PaseoLacustre;
 import cl.llanquihuetour.llanquihuetourapp.model.RutaGastronomica;
+import cl.llanquihuetour.llanquihuetourapp.model.ServicioTuristico;
+
+import java.util.ArrayList;
+import java.util.List;
 
 /**
  * Permite crear servicios de muestra.
  */
 public class GestorServicios {
+
+    List<ServicioTuristico> listaServicios = new ArrayList<>();
+
+    /**
+     * Crea objetos de las subclases de ServicioTuristico y los inserta en una lista con upcasting.
+     * @throws IllegalArgumentException En caso de que un constructor rechace un argumento.
+     */
+    public void listarSubClases() throws IllegalArgumentException {
+
+        // Si ya tiene elementos, salir.
+        if (!listaServicios.isEmpty()) {
+            return;
+        }
+
+        // Agregar objetos a la lista.
+        listaServicios.add(new PaseoLacustre(
+                        "Lago Tinguiririca", 3, "velero"));
+        listaServicios.add(new PaseoLacustre(
+                "Lago Ranco", 4, "lancha"));
+        listaServicios.add(new ExcursionCultural(
+                "Puerto de Talcahuano", 2, "Monitor Huáscar"));
+        listaServicios.add(new ExcursionCultural(
+                "Edificios Históricos", 3, "Iglesia de San Agustín"));
+        listaServicios.add(new RutaGastronomica(
+                "La Ruta Del Completo", 4, 3));
+        listaServicios.add(new RutaGastronomica(
+                "Comida Japonesa-Peruana", 3, 4));
+    }
+
+    /**
+     * Recorre la lista de servicios y muestra cada elemento usando mostrarInformacion().
+     * @throws IllegalArgumentException En caso
+     */
+    public void mostrarSubClases() throws IllegalArgumentException {
+
+        // Si la lista está vacía, llenarla.
+        if  (listaServicios.isEmpty()) {
+            listarSubClases();
+        }
+
+        // Mostrar cada elemento de la lista usando referencia de la clase padre.
+        for (ServicioTuristico servicio : listaServicios) {
+            System.out.println("Clase: " + servicio.getClass().getSimpleName());
+            servicio.mostrarInformacion();
+            System.out.println();
+        }
+    }
+
     /**
      * Crea objetos de prueba de subclases y los muestra por pantalla usando toString().
      */
