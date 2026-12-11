@@ -41,7 +41,7 @@ public class GestorServicios {
     /**
      * Recorre la lista de servicios y muestra cada elemento usando mostrarInformacion().
      * Se incluye información adicional con fines de aprendizaje.
-     * @throws IllegalArgumentException En caso
+     * @throws IllegalArgumentException
      */
     public void mostrarSubClases() throws IllegalArgumentException {
 
@@ -52,14 +52,9 @@ public class GestorServicios {
 
         // Mostrar cada elemento de la lista usando referencia de la clase padre.
         String clase = "";
-        boolean esSubClase = false;
         for (ServicioTuristico servicio : listaServicios) {
-            clase = servicio.getClass().getSimpleName();
-            if (servicio instanceof ServicioTuristico) {
-                esSubClase = true;
-            }
-            System.out.println(
-                    "Clase " + clase + (esSubClase ? ", instancia de ServicioTuristico." : "."));
+            clase = servicio.getTipo();
+            System.out.println("Clase " + clase + ":");
             servicio.mostrarInformacion();
             System.out.println();
         }

@@ -3,7 +3,7 @@ package cl.llanquihuetour.llanquihuetourapp.model;
 /**
  * Representa un servicio turístico genérico.
  */
-public class ServicioTuristico {
+public abstract class ServicioTuristico {
     private String nombre;
     private int duracionHoras;
 
@@ -45,6 +45,15 @@ public class ServicioTuristico {
         }
     }
 
+    public void mostrarInformacion() {
+        String info = "➡️El Servicio Turístico \"" + this.getNombre() +
+                "\" tiene una duración de " + this.getDuracionHoras() +
+                " horas.";
+        System.out.println(info);
+    }
+
+    public abstract String getTipo();
+
     @Override
     public String toString() {
         return "** ServicioTuristico: **\n" +
@@ -52,10 +61,5 @@ public class ServicioTuristico {
                 "Duración en horas: " + duracionHoras + "\n";
     }
 
-    public void mostrarInformacion() {
-        String info = "➡️El Servicio Turístico \"" + this.getNombre() +
-                "\" tiene una duración de " + this.getDuracionHoras() +
-                " horas.";
-        System.out.println(info);
-    }
+
 }

@@ -25,6 +25,11 @@ public class PaseoLacustre extends ServicioTuristico {
     }
 
     @Override
+    public String getTipo() {
+        return "Paseo Lacustre";
+    }
+
+    @Override
     public String toString() {
         return "** Paseo Lacustre: **\n" +
                 "Nombre: " + super.getNombre() + "\n" +

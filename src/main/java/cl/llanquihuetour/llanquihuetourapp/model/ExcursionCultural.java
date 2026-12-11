@@ -25,6 +25,11 @@ public class ExcursionCultural extends ServicioTuristico {
     }
 
     @Override
+    public String getTipo() {
+        return "Excursión Cultural";
+    }
+
+    @Override
     public String toString() {
         return "** Excursión Cultural: **\n" +
                 "Nombre: " + super.getNombre() + "\n" +

@@ -25,6 +25,11 @@ public class RutaGastronomica extends ServicioTuristico {
     }
 
     @Override
+    public String getTipo() {
+        return "Ruta Gastronómica";
+    }
+
+    @Override
     public String toString() {
         return "** Ruta Gastronómica: **\n" +
                 "Nombre: " + super.getNombre() + "\n" +
