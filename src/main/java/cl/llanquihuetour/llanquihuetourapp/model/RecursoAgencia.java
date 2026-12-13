@@ -1,14 +1,16 @@
 package cl.llanquihuetour.llanquihuetourapp.model;
 
 import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
+import java.util.Locale;
 
 /**
  * Representa un recurso de la agencia, pudiendo ser humano o material.
  */
 public abstract class RecursoAgencia {
-    String codigoInterno;
-    LocalDate fechaIngreso;
-    AreaEmpresa AreaEncargada;
+    private String codigoInterno;
+    private LocalDate fechaIngreso;
+    private AreaEmpresa AreaEncargada;
 
     public RecursoAgencia(String codigoInterno, LocalDate fechaIngreso, AreaEmpresa areaEncargada) {
         validarCodigoInterno(codigoInterno);
@@ -26,6 +28,12 @@ public abstract class RecursoAgencia {
 
     public LocalDate getFechaIngreso() {
         return fechaIngreso;
+    }
+
+    public String getFechaIngresoFormateada() {
+        Locale cl = Locale.of("es", "CL");
+        DateTimeFormatter fechaLarga = DateTimeFormatter.ofPattern("d 'de' MMMM 'de' yyyy", cl);
+        return fechaIngreso.format(fechaLarga);
     }
 
     public AreaEmpresa getAreaEncargada() {

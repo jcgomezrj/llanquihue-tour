@@ -6,12 +6,31 @@ import cl.llanquihuetour.llanquihuetourapp.model.*;
 
 import java.io.IOException;
 import java.nio.file.Path;
+import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
+
+        // Pruebas temporales
+        try {
+            GuiaTuristico guiaTuristico = new GuiaTuristico(
+                    "código",
+                    LocalDate.of(2026,10,2),
+                    AreaEmpresa.OPERACIONES,
+                    new Rut(16019943, '1'),
+                    "Nombres",
+                    "Apellidos",
+                    554_000,
+                    42);
+            System.out.println(guiaTuristico.mostrarResumen());
+        } catch (IllegalArgumentException e) {
+            System.err.println("Cagó: " + e.getMessage());
+        }
+
+
 
         // Declaraciones globales.
         GestorDatos gestorDatos = new GestorDatos();
