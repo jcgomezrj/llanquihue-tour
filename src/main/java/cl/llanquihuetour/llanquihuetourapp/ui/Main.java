@@ -25,12 +25,20 @@ public class Main {
                     "Apellidos",
                     554_000,
                     42);
+            ColaboradorExterno colaboradorExterno = new ColaboradorExterno(
+                    "DFG-123",
+                    LocalDate.of(2025, 2, 19),
+                    AreaEmpresa.ADMIN_FINANZAS,
+                    new Rut(12345678, '5'),
+                    "Pepito",
+                    "De Las Mercedes",
+                    5000,
+                    10000);
             System.out.println(guiaTuristico.mostrarResumen());
+            System.out.println(colaboradorExterno.mostrarResumen());
         } catch (IllegalArgumentException e) {
-            System.err.println("Cagó: " + e.getMessage());
+            System.err.println("Falló: " + e.getMessage());
         }
-
-
 
         // Declaraciones globales.
         GestorDatos gestorDatos = new GestorDatos();
