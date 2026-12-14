@@ -34,8 +34,15 @@ public class Main {
                     "De Las Mercedes",
                     5000,
                     10000);
+            Vehiculo vehiculo = new Vehiculo(
+                    "VC-12",
+                    LocalDate.of(2025,5,27),
+                    AreaEmpresa.OPERACIONES,
+                    "vHRg64",
+                    67_000);
             System.out.println(guiaTuristico.mostrarResumen());
             System.out.println(colaboradorExterno.mostrarResumen());
+            System.out.println(vehiculo.mostrarResumen());
         } catch (IllegalArgumentException e) {
             System.err.println("Falló: " + e.getMessage());
         }
